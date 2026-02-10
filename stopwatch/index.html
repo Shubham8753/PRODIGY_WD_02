@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="stopwatch-header">
+            <h1>⏱️ Stopwatch</h1>
+            <p class="subtitle">Measure time with precision</p>
+        </div>
+
+        <div class="stopwatch-display">
+            <div class="time-display">
+                <span class="time-unit" id="hours">00</span>
+                <span class="time-separator">:</span>
+                <span class="time-unit" id="minutes">00</span>
+                <span class="time-separator">:</span>
+                <span class="time-unit" id="seconds">00</span>
+                <span class="time-separator">.</span>
+                <span class="time-unit milliseconds" id="milliseconds">00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn start-btn" id="startBtn">
+                <span class="btn-icon">▶</span> Start
+            </button>
+            <button class="btn pause-btn" id="pauseBtn" style="display: none;">
+                <span class="btn-icon">⏸</span> Pause
+            </button>
+            <button class="btn lap-btn" id="lapBtn">
+                <span class="btn-icon">📍</span> Lap
+            </button>
+            <button class="btn reset-btn" id="resetBtn">
+                <span class="btn-icon">↻</span> Reset
+            </button>
+        </div>
+
+        <div class="status-info">
+            <span id="statusMessage">Ready to start</span>
+        </div>
+
+        <div class="laps-section">
+            <div class="laps-header">
+                <h2>Lap Times</h2>
+                <span class="lap-count" id="lapCount">0</span>
+            </div>
+            <div class="laps-list" id="lapsList">
+                <p class="no-laps">No laps recorded yet</p>
+            </div>
+            <button class="btn clear-laps-btn" id="clearLapsBtn" style="display: none;">
+                <span class="btn-icon">🗑</span> Clear Laps
+            </button>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-card">
+                <span class="stat-label">Fastest Lap</span>
+                <span class="stat-value" id="fastestLap">--:--:--</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Slowest Lap</span>
+                <span class="stat-value" id="slowestLap">--:--:--</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Avg Lap Time</span>
+                <span class="stat-value" id="avgLap">--:--:--</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
